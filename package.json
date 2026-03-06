@@ -10,5 +10,10 @@
     "ecosystem:cordova"
   ],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "fs-extra": "^11.0.0",
+    "xcode": "^3.0.1",
+    "cordova-common": "^5.0.0"
+  }
 }
